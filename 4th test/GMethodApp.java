@@ -31,19 +31,6 @@ import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/**
- * G-Method: A Simplified Approach for Balancing Chemical Equation
- * Fun, animated Java Swing app (single file).
- *
- * Features
- *  - Sign up / log in. Every account keeps its own saved history (stored in ~/.gmethod).
- *  - Learn, Practice, Balance Calculator, Progress, Profile, History, Tips, Example modal.
- *  - Colors, floating bubbles, button hover animations, page fades, confetti, animated progress.
- *  - Relaxing ambient music generated live (no audio files needed).
- *
- * Compile:  javac GMethodApp.java
- * Run:      java GMethodApp
- */
 public class GMethodApp extends JFrame {
 
     // ---------- Palette ----------
